@@ -1,0 +1,14 @@
+{
+  "name": "clipping",
+  "displayName": "Clipping Skills (ClipAI)",
+  "version": "0.1.0",
+  "description": "Skills that turn your agent into a short-form clip editor: explain why a viral clip worked, find your own version in a long video, check a clip's hook before you post, and roast a batch of clips. Powered by the ClipAI MCP.",
+  "author": { "name": "ClipAI", "url": "https://clipai.online" },
+  "homepage": "https://github.com/isi1314/clipping-skills",
+  "repository": "https://github.com/isi1314/clipping-skills",
+  "license": "MIT",
+  "keywords": ["clipping", "shorts", "tiktok", "reels", "hooks", "virality", "clipai", "mcp"],
+  "privacyPolicyUrl": "https://clipai.online/privacy",
+  "termsOfServiceUrl": "https://clipai.online/terms",
+  "documentationUrl": "https://clipai.online/mcp"
+}

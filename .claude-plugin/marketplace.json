@@ -1,0 +1,14 @@
+{
+  "name": "clipai",
+  "description": "ClipAI plugins for clipping long videos into shorts with Claude Code",
+  "owner": { "name": "ClipAI", "url": "https://clipai.online" },
+  "plugins": [
+    {
+      "name": "clipping",
+      "source": "./",
+      "description": "Clipping skills (why-it-worked, hook-check, clip-roast) plus the ClipAI MCP server, registered on install.",
+      "category": "media",
+      "tags": ["clipping", "shorts", "clipai", "mcp"]
+    }
+  ]
+}

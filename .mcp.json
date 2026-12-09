@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "clipai": {
+      "command": "npx",
+      "args": ["-y", "clipai-mcp"],
+      "env": { "CLIPAI_API_KEY": "${CLIPAI_API_KEY}" }
+    }
+  }
+}
