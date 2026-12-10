@@ -72,6 +72,7 @@ Per account. Over a limit you get `429` (no `Retry-After` header; back off and r
 
 | Route | Limit |
 |---|---|
+| `GET /api/me` | 60 a minute |
 | `POST /api/import` | 10 a minute, plus your plan's monthly video quota |
 | `POST /api/clips/{id}/render` | 30 a minute, 200 renders a day, 10 dubbed renders a day |
 | `POST /api/videos/{id}/find-more` | 5 a minute, 3 searches per video in total |
@@ -88,6 +89,24 @@ None. ClipAI does not send webhooks to your app yet. Poll the list routes instea
 The API is unversioned and lives under `/api`. New fields and new optional parameters may appear at any time, so read only the documented fields and ignore the rest. Questions: hello@clipai.online.
 
 ---
+
+## Check a key (who am I)
+
+`GET /api/me`
+
+Which ClipAI workspace a key belongs to. Use it to test a key and to label a connection (Zapier, Pipedream). Works with any valid key, with or without a plan.
+
+```bash
+curl https://clipai.online/api/me -H "Authorization: Bearer clip_YOUR_KEY"
+```
+
+```json
+{ "workspaceId": "ws_3f9a1c0e7b2d4a6f8e1c5b09", "workspaceName": "My Workspace", "planName": "Creator" }
+```
+
+`workspaceId` is stable for the workspace and safe to show; it is not used by any other route. `planName` is the plan's public name, for example `Starter`, `Creator`, `Studio`, `Trial` or `No active plan`. The response has only these three fields.
+
+Errors: `401` `unauthorized`, `429` `tooManyRequests`.
 
 ## Import a video from a link
 
