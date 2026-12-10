@@ -29,6 +29,8 @@ Make an API key in ClipAI under **Settings > API keys** (it starts with `clip_`)
 
 Scoring, finding moments and rendering need a paid ClipAI plan.
 
+Automation tools (Zapier, Make, n8n, Pipedream) and scripts can call the same routes over HTTP: see the [REST API reference](API.md).
+
 ## Skills
 
 - **why-it-worked**: paste a viral Short or TikTok. Get its hook type, its first line, the promise it makes and the second it pays off, then your own clips with the same shape.
